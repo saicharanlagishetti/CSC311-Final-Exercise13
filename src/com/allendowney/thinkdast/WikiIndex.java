@@ -1,3 +1,10 @@
+/**
+ * CSC311 Final Project - WikiIndex
+ * Added documentation for indexing system.
+ */
+
+
+
 package com.allendowney.thinkdast;
 
 import java.util.HashMap;
