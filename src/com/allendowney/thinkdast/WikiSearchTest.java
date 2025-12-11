@@ -1,3 +1,7 @@
+/**
+ * CSC311 Final Project - JUnit tests for WikiSearch.
+ * Added documentation for testing functionality.
+ */
 package com.allendowney.thinkdast;
 
 import static org.junit.Assert.*;
