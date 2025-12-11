@@ -1,4 +1,4 @@
-/** 
+/**
  * CSC311 Final Project - Search operations (AND, OR, MINUS)
  * Added Javadoc header for documentation requirement.
  */
