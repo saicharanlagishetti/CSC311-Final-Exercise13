@@ -1,3 +1,11 @@
+/** 
+ * CSC311 Final Project - Search operations (AND, OR, MINUS)
+ * Added Javadoc header for documentation requirement.
+ */
+
+
+
+
 package com.allendowney.thinkdast;
 
 import java.util.HashMap;
